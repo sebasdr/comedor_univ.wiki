@@ -9,3 +9,7 @@ También asignara estudiantes a una tarjeta en especifico, la cual solo pertenec
 - Registrar cuando el estudiante presento su tarjeta, se le registrara la fecha, hora, comida (desayuno, almuerzo)
 - Registrar al estudiante con una tarjeta
 - La tarjeta se deja de usar cuando termine el semestre, entonces al siguiente cambia con otro estudiante
+
+**Funcionalidades:**
+- Ingresar como un usuario (empleado), el cual puede registrarse
+- Mostrar todos todos los sellos de una tarjeta, segun el presente semestre
